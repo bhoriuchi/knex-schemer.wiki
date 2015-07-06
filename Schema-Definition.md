@@ -23,3 +23,25 @@ var schema = {
     ...
 };
 ```
+
+---
+##### Example
+```js
+var schema = {
+  user: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 255},
+    username: {type: c.type.string, size: 100},
+    email: {type: c.type.string, size: 200}
+  },
+  credential: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 255},
+    encryptedKey: {type: c.type.string, size: 255}
+  },
+  credential_user: {
+    credential_id: {type: c.type.integer, primary: true},
+    user_id: {type: c.type.integer, primary: true}
+  }
+};
+```
