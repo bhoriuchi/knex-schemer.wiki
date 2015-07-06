@@ -18,6 +18,7 @@ A column can be ignored by adding one of the ignorable attributes to the column'
 ---
 ##### Example
 ```js
+// columns email, note, and _hello will all be ignored
 var schema = {
   user: {
     id: {type: c.type.integer, primary: true, increments: true},
