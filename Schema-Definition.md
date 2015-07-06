@@ -25,12 +25,16 @@ var schema = {
 ```
 
 ---
-##### Example
+##### Basic Example
 ```js
 // use the constants module for type values
 var c = schemer.constants;
 
 // define the schema for a user with multiple email addresses
+// two entity tables and one junction table will be defined
+// the entity tables will each define a primary key and the
+// junction table will define a composite key by defining a
+// primary key on 2 or more columns
 var schema = {
   user: {
     id: {type: c.type.integer, primary: true, increments: true},
@@ -46,6 +50,39 @@ var schema = {
   email_user: {
     email_id: {type: c.type.integer, primary: true},
     user_id: {type: c.type.integer, primary: true}
+  }
+};
+```
+
+---
+##### Ignore example
+```js
+// use the constants module for type values
+var c = schemer.constants;
+
+// in this example we define the relationship belongsToMany that
+// can be used by bookshelf-factory to generate a model with a
+// one-to-many relationship, pulling the data from the email table
+// the _hello column is also ignored and can be used to define 
+// table level properties. in this instance a function that
+// returns hello
+var schema = {
+  user: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 255},
+    username: {type: c.type.string, size: 100},
+    password: {type: c.type.string, size: 255},
+    email: {hasMany: 'email'},
+    _hello: {
+      invoke: function() {
+        return 'Hello!';
+      }
+    }
+  },
+  email: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    user_id: {type: c.type.integer},
+    address: {type: c.type.string, size:255}
   }
 };
 ```
