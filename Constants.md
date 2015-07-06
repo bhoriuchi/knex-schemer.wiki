@@ -5,6 +5,11 @@ knex-schemer includes a constants module that can be used when defining schema t
 ---
 ##### Example
 ```js
+var schemer = require('knex-schemer')(knex);
+var c       = schemer.constants;
+console.log(c.string);
+
+// > string
 ```
 
 ---
