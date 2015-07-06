@@ -1,6 +1,7 @@
 # Change Log
 ---
 * **07/06/2015**
+  * created wiki
   * added exception handling to the loader
   * published version **0.1.10** to npm
 * **06/29/2015**
