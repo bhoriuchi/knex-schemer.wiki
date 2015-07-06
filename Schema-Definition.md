@@ -11,13 +11,13 @@ Column definitions can contain ignore attributes that are used to bypass the cre
 ```js
 var schema = {
     <table 1 name>: {
-        <column 1 name>: { type: <data type>, [additional column options] },
-        <column 2 name>: { type: <data type>, [additional column options] },
+        <column 1 name>: { <attribute>: <value>, [additional column attributes] },
+        <column 2 name>: { <attribute>: <value>, [additional column attributes] },
         ...
     },
     <table 2 name>: {
-        <column 1 name>: { type: <data type>, [additional column options] },
-        <column 2 name>: { type: <data type>, [additional column options] },
+        <column 1 name>: { <attribute>: <value>, [additional column attributes] },
+        <column 2 name>: { <attribute>: <value>, [additional column attributes] },
         ...
     },
     ...
