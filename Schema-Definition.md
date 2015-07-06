@@ -55,7 +55,7 @@ var schema = {
 ```
 
 ---
-##### Ignore example
+##### Ignore/Extensible example
 ```js
 // use the constants module for type values
 var c = schemer.constants;
