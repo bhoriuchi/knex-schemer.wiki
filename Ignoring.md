@@ -14,3 +14,23 @@ A column can be ignored by adding one of the ignorable attributes to the column'
 * **belongsToMany**: *"table/model name"*
 * **extendProto**: *object containing [bookshelf.js](http://bookshelfjs.org/) prototype extension*
 * **extendClass**: *object containing [bookshelf.js](http://bookshelfjs.org/) class extension*
+
+---
+##### Example
+```js
+var schema = {
+  user: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 255},
+    username: {type: c.type.string, size: 100},
+    password: { type: c.type.string, size: 255 },
+    email: { hasMany: true, table: 'email' },
+    note: {ignore: true},
+    _hello: {
+      invoke: function() {
+        return 'Hello!';
+      }
+    }
+  }
+};
+```
