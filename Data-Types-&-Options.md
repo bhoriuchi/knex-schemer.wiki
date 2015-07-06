@@ -180,3 +180,7 @@ When specifying a type the parameter type: &lt;data type&gt; should be specified
 
   </tbody>
 </table>
+
+---
+##### Ignorable options
+See [Ignoring](https://github.com/bhoriuchi/knex-schemer/wiki/Ignoring)
