@@ -27,19 +27,24 @@ var schema = {
 ---
 ##### Example
 ```js
+// use the constants module for type values
+var c = schemer.constants;
+
+// define the schema for a user with multiple email addresses
 var schema = {
   user: {
     id: {type: c.type.integer, primary: true, increments: true},
     name: {type: c.type.string, size: 255},
     username: {type: c.type.string, size: 100},
-    email: {type: c.type.string, size: 200}
+    password: {type: c.type.string, size: 255}
   },
-  credential: {
+  email: {
     id: {type: c.type.integer, primary: true, increments: true},
-    encryptedKey: {type: c.type.string, size: 255}
+    address: {type: c.type.string, size:255}
+
   },
-  credential_user: {
-    credential_id: {type: c.type.integer, primary: true},
+  email_user: {
+    email_id: {type: c.type.integer, primary: true},
     user_id: {type: c.type.integer, primary: true}
   }
 };
