@@ -1,0 +1,23 @@
+# Schema Definition
+---
+knex-schemer uses the schema definition to create/sync/delete tables in the database. The schema definition is a simple JavaScript object in JSON format. Each key in the parent object defines a table name and its property is an object that defines that tables columns. Each column object then defines how that column should be built. 
+
+Column definitions can contain ignore attributes that are used to bypass the creation of the column when using the column as a relationship or other extensible property. Any column that is **not ignorable** requires a type
+
+---
+##### Format
+```js
+var schema = {
+    <table 1 name>: {
+        <column 1 name>: { type: <data type>, [additional column options] },
+        <column 2 name>: { type: <data type>, [additional column options] },
+        ...
+    },
+    <table 2 name>: {
+        <column 1 name>: { type: <data type>, [additional column options] },
+        <column 2 name>: { type: <data type>, [additional column options] },
+        ...
+    },
+    ...
+};
+```
