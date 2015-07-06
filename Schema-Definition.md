@@ -36,7 +36,6 @@ var schema = {
   },
   credential: {
     id: {type: c.type.integer, primary: true, increments: true},
-    name: {type: c.type.string, size: 255},
     encryptedKey: {type: c.type.string, size: 255}
   },
   credential_user: {
