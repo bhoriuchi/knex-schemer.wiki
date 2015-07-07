@@ -1,5 +1,6 @@
 Usage
 ---
+* [Change Log](https://github.com/bhoriuchi/knex-schemer/wiki/Change-Log)
 * [Install](https://github.com/bhoriuchi/knex-schemer/wiki/Install)
 * [Define](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)
   * [Constants](https://github.com/bhoriuchi/knex-schemer/wiki/Constants)
