@@ -15,3 +15,4 @@ knex-schemer is a tool that allows you to define a database schema in JSON forma
 * [Methods](https://github.com/bhoriuchi/knex-schemer/wiki/Methods)
 * [Loading Data](https://github.com/bhoriuchi/knex-schemer/wiki/Loading-Data)
 * [Basic Example](https://github.com/bhoriuchi/knex-schemer/wiki/Basic-Example)
+* [Complete Example](https://github.com/bhoriuchi/knex-schemer/wiki/Complete-Example)
