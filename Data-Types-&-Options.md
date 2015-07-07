@@ -93,6 +93,21 @@ When specifying a type the parameter type: &lt;data type&gt; should be specified
   </tbody>
 </table>
 
+
+##### Example of some type and option combinations
+```js
+// the id field has a type of integer and 2 additional options
+// set for auto-increment and primary key
+// the name field is type string with a size option set to 
+// 50 which means the maximum length of text that the name 
+// column will hold is 50 characters
+var schema = {
+  user: {
+    id: {type: 'integer', primary: true, increments: true},
+    name: {type: 'string', size: 50}
+  }
+};
+```
 ---
 ##### Non-Type Options
 <table>
