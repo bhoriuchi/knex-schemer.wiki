@@ -2,7 +2,7 @@ Usage
 ---
 * [Change Log](https://github.com/bhoriuchi/knex-schemer/wiki/Change-Log)
 * [Install](https://github.com/bhoriuchi/knex-schemer/wiki/Install)
-* [KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schemer-Definition-Format)
+* [Define](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schemer-Definition-Format)
 * [Set-up & Require](https://github.com/bhoriuchi/knex-schemer/wiki/Set-up-&-Require)
 * [Methods](https://github.com/bhoriuchi/knex-schemer/wiki/Methods)
 * [Loading Data](https://github.com/bhoriuchi/knex-schemer/wiki/Loading-Data)
