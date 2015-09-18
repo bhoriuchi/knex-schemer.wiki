@@ -2,6 +2,7 @@
 ---
 * **09/18/2015**
   * cleaned up all code, added comments, and modified all database access methods to use transactions
+  * also added transaction support between methods.
 * **07/06/2015**
   * created wiki
   * added exception handling to the loader
