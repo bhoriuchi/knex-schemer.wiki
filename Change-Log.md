@@ -1,5 +1,7 @@
 # Change Log
 ---
+* **09/18/2015**
+  * cleaned up all code, added comments, and modified all database access methods to use transactions
 * **07/06/2015**
   * created wiki
   * added exception handling to the loader
