@@ -1,8 +1,11 @@
-# Change Log
----
+| <h4>❁ What's new!</h4> |
+| :--- |
+| This section chronicles the high level changes that have gone into the development of this module. Think of this as more than a commit message and less than a blog. |
+| <h4>❁ Log</h4> |
 * **09/18/2015**
   * cleaned up all code, added comments, and modified all database access methods to use transactions
   * also added transaction support between methods.
+  * attempting to update the wiki with better information and formatting
 * **07/06/2015**
   * created wiki
   * added exception handling to the loader
