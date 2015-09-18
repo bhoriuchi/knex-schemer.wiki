@@ -26,5 +26,5 @@ var schema = {
             scale: 2
         }
     }
-}
+};
 ```
