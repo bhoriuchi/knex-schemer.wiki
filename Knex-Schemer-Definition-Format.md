@@ -1,4 +1,4 @@
-| <h4>❁ Description</h4> |
+| <h4>❁ Overview</h4> |
 | :--- |
 | <br>***Knex-Schemer Definition Format*** or [`KSDF`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schemer-Definition-Format#-syntax) is a standard format for defining a relational database schema in [`JSON`](http://json.org/) that can be extended to provide non-database specific data/configuration, and ultimately consumed by [`knex-schemer`](https://github.com/bhoriuchi/knex-schemer) to create and manage a database schema via [`Knex.js`](http://knexjs.org/).<br><br>*Related documentation: [`Data Types`](https://github.com/bhoriuchi/knex-schemer/wiki/Data-Types) and [`Column Options`](https://github.com/bhoriuchi/knex-schemer/wiki/Column-Options)*<br><br> |
 | <h4>❁ Notation</h4> |
