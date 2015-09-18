@@ -6,7 +6,7 @@
 | <h4>❁ Syntax</h4> |
 | |
 | <h5>☴ Schema Syntax</h5> |
-| <br>{<br>&nbsp; &nbsp; tableName: *[`JSON Object`](http://json.org/) of [`Table`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schema-Definition-Format#-table-syntax)* ...,<br>}<br><br> |
+| <br>{<br>&nbsp; &nbsp; tableName: *[`JSON Object`](http://json.org/) of [`Table`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schemer-Definition-Format#-table-syntax)* ...,<br>}<br><br> |
 | <h5>☴ Table Syntax</h5> |
 | <br>{<br>&nbsp; &nbsp; columnName: *[`JSON Object`](http://json.org/) of [`Column`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schemer-Definition-Format#-column-syntax)* ...,<br>&nbsp; &nbsp; _extensionName: *[`JSON Object`](http://json.org/) (optional)* ...,<br>}<br><br> |
 | <h5>☴ Column Syntax</h5> |
