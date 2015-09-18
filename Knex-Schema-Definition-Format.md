@@ -11,9 +11,9 @@
 | <br>{<br>&nbsp; &nbsp; columnName: *[`JSON Object`](http://json.org/) of [`Column`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schema-Definition-Format#-column-syntax)* ...,<br>&nbsp; &nbsp; _extensionName: *[`JSON Object`](http://json.org/) (optional)* ...,<br>}<br><br> |
 | <h5>☴ Column Syntax</h5> |
 | <br>{<br>&nbsp; &nbsp; type: *[`DataType`](https://github.com/bhoriuchi/knex-schemer/wiki/Data-Types)* *(optional)*,<br>&nbsp; &nbsp; option: *[`ColumnOption`](https://github.com/bhoriuchi/knex-schemer/wiki/Column-Options) (optional)* ...,<br>&nbsp;&nbsp;&nbsp;&nbsp;extension: [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) *(optional)* ...,<br>}<br><br> |
-| |
+| <h4>❁ Examples</h4> |
 
-### ❁ Basic Example
+<h5>☴ Basic Example</h5>
 A simple schema with user and location tables
 ```js
 var schema = {
@@ -63,6 +63,44 @@ Creates Tables
 | **options** | `PrimaryKey`,<br>`NotNULL`,<br>`Unsigned`,<br>`AutoIncrement` | `NotNULL` | `NotNULL`,<br>`Unique` | `NotNULL` | `NotNULL` |  |
 
 <br>
+
+| `location`  | id   | name |
+| :-------- | :--- | :----- |
+| **type** | `INT(10)` | `VARCHAR(255)` |
+| **options** | `PrimaryKey`,<br>`NotNULL`,<br>`Unsigned`,<br>`AutoIncrement` | `NotNULL` | 
+
+<br>
+
+<h5>☴ Extended Schema Example</h5>
+Shows a table schema that has been extended to work with [`dreamcatcher.js`](https://github.com/bhoriuchi/dreamcatcher) which looks for a `_rest` field
+```js
+var schema = {
+    location: {
+        id: {
+            type: 'integer',
+            primary: true,
+            increments: true
+        }
+        name: {
+            type: 'string'
+        }
+    },
+    _rest : {
+        auth: function(req, res, next) {
+            // authentication code
+        },
+        methods: {
+            HEAD: {}
+            GET: {},
+            POST: {},
+            PUT: {},
+            DELETE: {}
+        }
+    }
+}
+```
+
+Creates Tables
 
 | `location`  | id   | name |
 | :-------- | :--- | :----- |
