@@ -1,6 +1,6 @@
 | <h4>❁ What's new!</h4> |
 | :--- |
-| This section chronicles the high level changes that have gone into the development of this module. Think of this as more than a commit message and less than a blog. |
+| <br>This section chronicles the high level changes that have gone into the development of this module. Think of this as more than a commit message and less than a blog.<br><br> |
 | <h4>❁ Log</h4> |
 * **09/18/2015**
   * cleaned up all code, added comments, and modified all database access methods to use transactions
