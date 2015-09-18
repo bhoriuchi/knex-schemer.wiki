@@ -55,7 +55,7 @@ var schema = {
 }
 ```
 
-Creates Tables
+Creates Table(s)
 
 | `user` | id   | name | username | passwordHash | email | location |
 | :-------- | :--- | :----- | :----------- | :---------------- | :----- | :-------- |
@@ -100,7 +100,7 @@ var schema = {
 }
 ```
 
-Creates Tables
+Creates Table(s)
 
 | `location`  | id   | name |
 | :-------- | :--- | :----- |
