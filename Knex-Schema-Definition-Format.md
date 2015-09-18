@@ -1,6 +1,6 @@
 | <h4>❁ Description</h4> |
 | :--- |
-| <br>***Knex Schema Definition Format*** or [`KSDF`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schema-Definition-Format#-syntax) is a standard format for defining a relational database schema in [`JSON`](http://json.org/) that can be extended to provide non-database specific data/configuration and ultimately consumed by [`knex-schemer`](https://github.com/bhoriuchi/knex-schemer) to create and manage a database schema.<br><br> |
+| <br>***Knex Schema Definition Format*** or [`KSDF`](https://github.com/bhoriuchi/knex-schemer/wiki/Knex-Schema-Definition-Format#-syntax) is a standard format for defining a relational database schema in [`JSON`](http://json.org/) that can be extended to provide non-database specific data/configuration, and ultimately consumed by [`knex-schemer`](https://github.com/bhoriuchi/knex-schemer) to create and manage a database schema.<br><br> |
 | <h4>❁ Notation</h4> |
 | <br>The following notations are used to document syntax where language is insufficient<br><br><table><tr><td><b>Notation</b></td><td><b>Description</b></td></tr><tr><td>...</td><td>one or more, *not an array* </td></tr><tr><td>_</td><td>as a prefix to a field name indicates the field is an extension and its name must be prefixed with an underscore</td></tr><tr><td>(optional)</td><td>not required</td></tr></table><br> |
 | <h4>❁ Syntax</h4> |
