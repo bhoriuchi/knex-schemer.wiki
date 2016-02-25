@@ -4,7 +4,7 @@
 | <h4>❁ Log</h4> |
 * **02/25/2016**
   * updated lodash, knex, and bluebird dependencies to latest
-  * published version `0.1.17** to npm
+  * published version **0.1.17** to npm
 * **09/18/2015**
   * cleaned up all code, added comments, and modified all database access methods to use transactions
   * also added transaction support between methods.
