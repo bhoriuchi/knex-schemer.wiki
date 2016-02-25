@@ -2,6 +2,9 @@
 | :--- |
 | <br>This section chronicles the high level changes that have gone into the development of this module. Think of this as more than a commit message and less than a blog.<br><br> |
 | <h4>❁ Log</h4> |
+* **02/25/2016**
+  * updated lodash, knex, and bluebird dependencies to latest
+  * published version `0.1.17** to npm
 * **09/18/2015**
   * cleaned up all code, added comments, and modified all database access methods to use transactions
   * also added transaction support between methods.
